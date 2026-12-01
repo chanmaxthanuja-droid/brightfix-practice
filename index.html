@@ -211,18 +211,77 @@
   </section>
 
 
-  <!-- CTA -->
-  <section class="cta-section" id="contact">
-    <div>
-      <span class="eyebrow">LET'S GET STARTED</span>
-      <h2>Ready to Improve Your Home?</h2>
-      <p>Tell us about your project. Let's make it happen.</p>
+ 
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+
+  <div class="contact-heading">
+    <span class="eyebrow">GET IN TOUCH</span>
+    <h2>Let's Talk About Your <span>Project.</span></h2>
+    <p>Have a question or need help? Our team is ready to assist you.</p>
+  </div>
+
+  <div class="contact-container">
+
+    <div class="contact-info">
+      <h3>Contact Information</h3>
+      <p>Reach out to BrightFix. We would love to hear from you.</p>
+
+      <div class="contact-item">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <strong>Phone Number</strong>
+          <a href="tel:+12025550147">+1 (202) 555-0147</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-solid fa-envelope"></i>
+        <div>
+          <strong>Email Address</strong>
+          <a href="mailto:hello@brightfix.example">hello@brightfix.example</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-solid fa-location-dot"></i>
+        <div>
+          <strong>Our Address</strong>
+          <p>120 Main Street, Buffalo, NY 14202, USA</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-solid fa-clock"></i>
+        <div>
+          <strong>Business Hours</strong>
+          <p>Monday – Saturday<br>8:00 AM – 6:00 PM</p>
+        </div>
+      </div>
     </div>
 
-    <a href="mailto:hello@brightfix.example" class="cta-btn">
-      Request a Free Quote <i class="fa-solid fa-arrow-right"></i>
-    </a>
-  </section>
+    <div class="contact-form">
+      <h3>Send Us a Message</h3>
+      <p>Fill in the form and tell us how we can help.</p>
+
+      <form onsubmit="sendMessage(event)">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+
+        <button type="submit" class="contact-submit">
+          Send Message <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
 
 
   <!-- Footer -->
